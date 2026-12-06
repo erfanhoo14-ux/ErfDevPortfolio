@@ -72,6 +72,7 @@ I also work on websites and web-based projects, focusing on:
 
 - **Portfolio:** https://erfdev.ir
 - **GitHub:** https://github.com/erfanhoo14-ux
+ **Gmail:** erfanhoo14@gmail.com
 
 ## 🎯 Current Goals
 
